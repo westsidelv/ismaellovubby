@@ -1,0 +1,129 @@
+body {
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+
+}
+.cuando{
+    font-family: 'Dancing Script';
+    font-size: 1.50em;
+
+}
+.login {
+    border: 5px solid #c084fc; /* Morado claro */
+    border-radius: 24px;
+    padding: 32px 24px;
+    background: #fae4f5;
+    box-shadow: 0 8px 32px rgba(192, 132, 252, 0.2);
+    width: 320px;
+    z-index: 10;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.login::before {
+    content: "💜";
+    font-size: 48px;
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.7;
+}
+
+label {
+    font-size: 1.2em;
+    color: #a855f7;
+    font-weight: bold;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+    margin-top: 40px; /* Baja el texto */
+}
+
+input[type="text"] {
+    border: 2px solid #c084fc;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 1.1em;
+    text-align: center;
+    margin-bottom: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #a855f7;
+}
+
+button {
+    background: linear-gradient(90deg, #c084fc 0%, #fbc2eb 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(192, 132, 252, 0.2);
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #a855f7 0%, #fbc2eb 100%);
+}
+
+#mensaje {
+    margin-top: 18px;
+    font-size: 1.1em;
+    color: #a855f7;
+    font-weight: bold;
+    text-align: center;
+    min-height: 24px;
+}
+
+form#formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 32px; /* Agrega espacio arriba para evitar que el texto suba */
+}
+
+.kitty-imgs {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 40px; /* Baja más las fotos */
+}
+
+.kitty {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+.foto {
+    position: absolute;
+    width: 80px; /* Tamaño base */
+    animation: caer 5s linear forwards; /* Animación de caída */
+}
+
+@keyframes caer {
+    0% {
+        top: -40px;
+        opacity: 0.7;
+    }
+    90% {
+        opacity: 0.6;
+    }
+    100% {
+        top: 100vh;
+        opacity: 0;
+    }
+} 

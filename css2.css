@@ -1,0 +1,75 @@
+body {
+    overflow: hidden;
+}
+
+.amor-mensaje {
+    border: 5px solid #c084fc;
+    border-radius: 24px;
+    padding: 40px 32px 32px 32px;
+    background: #ffdbf7;
+    box-shadow: 0 8px 32px rgba(192, 132, 252, 0.2);
+    width: 340px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    font-family: 'Dancing Script';
+    font-size: 1.50em;
+    font-weight: 700;
+    color: #a855f7;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.amor-mensaje::before {
+    content: "💜";
+    font-size: 48px;
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.7;
+}
+
+.frase {
+    position: absolute;
+    left: 0;
+    font-size: 8em; /* Más grande */
+    color: #a855f7;
+    pointer-events: none;
+    white-space: nowrap;
+    font-family: 'Dancing Script', cursive;
+    text-shadow: 0 2px 8px #c084fc44;
+    animation: caer 6s linear forwards;
+    font-weight: bold; /* Negrita */
+}
+
+.foto {
+    position: absolute;
+    border-radius: 10px;
+    width: 100px; /* Tamaño base */
+    animation: caer 5s linear forwards; /* Animación de caída */
+}
+
+@keyframes caer {
+    0% {
+        top: -40px;
+       
+    }
+    90% {
+        opacity: 0.6;
+    }
+    100% {
+        top: 100vh;
+        opacity: 0;
+    }
+}
+
+
+
